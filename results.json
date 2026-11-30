@@ -1,0 +1,36 @@
+{
+  "comparison": {
+    "RGB": {
+      "k": 1.0,
+      "test_accuracy": 0.8070175438596491,
+      "cv_accuracy_mean": 0.87048439683279,
+      "cv_accuracy_std": 0.030320107065375513
+    },
+    "HSV": {
+      "k": 9.0,
+      "test_accuracy": 0.8333333333333334,
+      "cv_accuracy_mean": 0.8840071417481756,
+      "cv_accuracy_std": 0.026815223971784163
+    },
+    "CIELAB": {
+      "k": 15.0,
+      "test_accuracy": 0.8508771929824561,
+      "cv_accuracy_mean": 0.8857568700512343,
+      "cv_accuracy_std": 0.026341554019847384
+    }
+  },
+  "unlabelled_examples": {
+    "teal": "green",
+    "lavender": "purple",
+    "turquoise": "blue",
+    "maroon": "red",
+    "beige": "green",
+    "lilac": "purple",
+    "khaki": "green",
+    "salmon": "pink",
+    "mustard": "yellow",
+    "navy": "blue",
+    "cinnamon": "orange",
+    "mauve": "pink"
+  }
+}
