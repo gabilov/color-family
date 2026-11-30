@@ -59,7 +59,7 @@ def main():
     ConfusionMatrixDisplay.from_estimator(
         lab, X_test, y_test, labels=FAMILIES, cmap="Blues", colorbar=False, ax=ax, xticks_rotation=45
     )
-    ax.set_title("CIELAB + kNN — test set")
+    ax.set_title("CIELAB + kNN, test set")
     fig.tight_layout()
     fig.savefig(FIG / "confusion_matrix.png", dpi=150)
     plt.close(fig)
